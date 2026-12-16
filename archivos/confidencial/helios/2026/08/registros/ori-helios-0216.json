@@ -1,0 +1,74 @@
+{
+  "referencia": "ORI-HELIOS-0216",
+  "proyecto": "HELIOS",
+  "linea": "Energía y radiación solar",
+  "clasificacion": "CONFIDENCIAL",
+  "fecha": "2026-08-04",
+  "unidad": "Calidad",
+  "estacion": "EST-12",
+  "estado": "EN REVISION",
+  "media": 25.192,
+  "simulado": true,
+  "mediciones": [
+    {
+      "muestra": 1,
+      "valor": 22.799,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 2,
+      "valor": 26.463,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 3,
+      "valor": 26.986,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 4,
+      "valor": 23.547,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 5,
+      "valor": 27.267,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 6,
+      "valor": 24.269,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 7,
+      "valor": 25.22,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 8,
+      "valor": 27.605,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 9,
+      "valor": 22.483,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 10,
+      "valor": 24.694,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 11,
+      "valor": 27.173,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 12,
+      "valor": 23.796,
+      "unidad": "u.a."
+    }
+  ]
+}

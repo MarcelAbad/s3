@@ -1,0 +1,10 @@
+INSTITUTO ORION | Departamento de Investigación
+SIMULACIÓN DOCENTE — INTERNO
+ORI-HELIOS-0232 | 2026-08-20
+Proyecto: HELIOS — Energía y radiación solar
+Unidad: Operaciones
+Estado: VALIDADO
+
+Objeto: verificar la estabilidad de la estación EST-04.
+Resultado: media 22.551 u.a. sobre 12 muestras.
+Acción: archivar informe y conservar trazabilidad.

@@ -1,0 +1,74 @@
+{
+  "referencia": "ORI-IRIS-0239",
+  "proyecto": "IRIS",
+  "linea": "Procesamiento de imágenes",
+  "clasificacion": "RESTRINGIDO",
+  "fecha": "2026-08-27",
+  "unidad": "Operaciones",
+  "estacion": "EST-11",
+  "estado": "PENDIENTE",
+  "media": 23.81,
+  "simulado": true,
+  "mediciones": [
+    {
+      "muestra": 1,
+      "valor": 26.876,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 2,
+      "valor": 21.674,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 3,
+      "valor": 21.312,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 4,
+      "valor": 20.642,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 5,
+      "valor": 26.256,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 6,
+      "valor": 24.628,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 7,
+      "valor": 21.965,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 8,
+      "valor": 27.961,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 9,
+      "valor": 23.529,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 10,
+      "valor": 25.446,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 11,
+      "valor": 22.653,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 12,
+      "valor": 22.777,
+      "unidad": "u.a."
+    }
+  ]
+}

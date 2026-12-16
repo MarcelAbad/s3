@@ -1,0 +1,10 @@
+INSTITUTO ORION | Departamento de Investigación
+SIMULACIÓN DOCENTE — RESERVADO
+ORI-IRIS-0223 | 2026-08-11
+Proyecto: IRIS — Procesamiento de imágenes
+Unidad: Calidad
+Estado: VALIDADO
+
+Objeto: verificar la estabilidad de la estación EST-07.
+Resultado: media 23.394 u.a. sobre 12 muestras.
+Acción: archivar informe y conservar trazabilidad.

@@ -1,0 +1,74 @@
+{
+  "referencia": "ORI-IRIS-0095",
+  "proyecto": "IRIS",
+  "linea": "Procesamiento de imágenes",
+  "clasificacion": "RESERVADO",
+  "fecha": "2026-04-05",
+  "unidad": "Calidad",
+  "estacion": "EST-11",
+  "estado": "PENDIENTE",
+  "media": 23.811,
+  "simulado": true,
+  "mediciones": [
+    {
+      "muestra": 1,
+      "valor": 25.08,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 2,
+      "valor": 25.262,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 3,
+      "valor": 21.462,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 4,
+      "valor": 23.677,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 5,
+      "valor": 20.731,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 6,
+      "valor": 22.097,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 7,
+      "valor": 25.666,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 8,
+      "valor": 23.35,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 9,
+      "valor": 21.821,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 10,
+      "valor": 24.651,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 11,
+      "valor": 26.584,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 12,
+      "valor": 25.346,
+      "unidad": "u.a."
+    }
+  ]
+}

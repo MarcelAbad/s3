@@ -1,0 +1,10 @@
+INSTITUTO ORION | Departamento de Investigación
+SIMULACIÓN DOCENTE — CONFIDENCIAL
+ORI-VEGA-0021 | 2026-01-21
+Proyecto: VEGA — Materiales y ensayos
+Unidad: Instrumentación
+Estado: EN REVISION
+
+Objeto: verificar la estabilidad de la estación EST-09.
+Resultado: media 24.724 u.a. sobre 12 muestras.
+Acción: revisar calibración y repetir el ensayo.

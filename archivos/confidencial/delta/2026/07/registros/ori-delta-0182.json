@@ -1,0 +1,74 @@
+{
+  "referencia": "ORI-DELTA-0182",
+  "proyecto": "DELTA",
+  "linea": "Análisis de señales",
+  "clasificacion": "CONFIDENCIAL",
+  "fecha": "2026-07-01",
+  "unidad": "Análisis de datos",
+  "estacion": "EST-02",
+  "estado": "PENDIENTE",
+  "media": 24.431,
+  "simulado": true,
+  "mediciones": [
+    {
+      "muestra": 1,
+      "valor": 24.846,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 2,
+      "valor": 25.687,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 3,
+      "valor": 24.171,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 4,
+      "valor": 26.926,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 5,
+      "valor": 24.849,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 6,
+      "valor": 22.183,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 7,
+      "valor": 23.415,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 8,
+      "valor": 24.354,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 9,
+      "valor": 25.921,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 10,
+      "valor": 22.114,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 11,
+      "valor": 24.465,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 12,
+      "valor": 24.239,
+      "unidad": "u.a."
+    }
+  ]
+}

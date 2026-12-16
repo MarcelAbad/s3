@@ -1,0 +1,74 @@
+{
+  "referencia": "ORI-VEGA-0141",
+  "proyecto": "VEGA",
+  "linea": "Materiales y ensayos",
+  "clasificacion": "RESTRINGIDO",
+  "fecha": "2026-05-21",
+  "unidad": "Instrumentación",
+  "estacion": "EST-09",
+  "estado": "EN REVISION",
+  "media": 25.168,
+  "simulado": true,
+  "mediciones": [
+    {
+      "muestra": 1,
+      "valor": 27.655,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 2,
+      "valor": 26.985,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 3,
+      "valor": 25.318,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 4,
+      "valor": 23.223,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 5,
+      "valor": 25.223,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 6,
+      "valor": 22.712,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 7,
+      "valor": 25.258,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 8,
+      "valor": 23.757,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 9,
+      "valor": 27.619,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 10,
+      "valor": 25.745,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 11,
+      "valor": 21.012,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 12,
+      "valor": 27.503,
+      "unidad": "u.a."
+    }
+  ]
+}

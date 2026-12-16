@@ -1,0 +1,10 @@
+{
+  "Rules": [
+    {
+      "ID": "caducar-temporales",
+      "Status": "Enabled",
+      "Filter": { "Prefix": "temporales/" },
+      "Expiration": { "Days": 7 }
+    }
+  ]
+}

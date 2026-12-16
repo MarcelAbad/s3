@@ -1,0 +1,10 @@
+INSTITUTO ORION | Departamento de Investigación
+SIMULACIÓN DOCENTE — INTERNO
+ORI-LUMEN-0036 | 2026-02-05
+Proyecto: LUMEN — Óptica aplicada
+Unidad: Análisis de datos
+Estado: EN REVISION
+
+Objeto: verificar la estabilidad de la estación EST-12.
+Resultado: media 23.499 u.a. sobre 12 muestras.
+Acción: revisar calibración y repetir el ensayo.

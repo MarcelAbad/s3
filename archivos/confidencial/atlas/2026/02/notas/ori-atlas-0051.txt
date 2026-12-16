@@ -1,0 +1,10 @@
+INSTITUTO ORION | Departamento de Investigación
+SIMULACIÓN DOCENTE — CONFIDENCIAL
+ORI-ATLAS-0051 | 2026-02-20
+Proyecto: ATLAS — Cartografía experimental
+Unidad: Análisis de datos
+Estado: EN REVISION
+
+Objeto: verificar la estabilidad de la estación EST-03.
+Resultado: media 23.207 u.a. sobre 12 muestras.
+Acción: revisar calibración y repetir el ensayo.

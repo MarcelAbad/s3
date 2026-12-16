@@ -1,0 +1,74 @@
+{
+  "referencia": "ORI-NEXO-0098",
+  "proyecto": "NEXO",
+  "linea": "Redes de instrumentación",
+  "clasificacion": "INTERNO",
+  "fecha": "2026-04-08",
+  "unidad": "Operaciones",
+  "estacion": "EST-02",
+  "estado": "PENDIENTE",
+  "media": 25.955,
+  "simulado": true,
+  "mediciones": [
+    {
+      "muestra": 1,
+      "valor": 20.686,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 2,
+      "valor": 27.999,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 3,
+      "valor": 25.963,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 4,
+      "valor": 26.4,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 5,
+      "valor": 27.679,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 6,
+      "valor": 27.887,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 7,
+      "valor": 25.571,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 8,
+      "valor": 26.921,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 9,
+      "valor": 26.229,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 10,
+      "valor": 27.239,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 11,
+      "valor": 26.274,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 12,
+      "valor": 22.612,
+      "unidad": "u.a."
+    }
+  ]
+}

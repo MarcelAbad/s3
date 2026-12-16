@@ -1,0 +1,74 @@
+{
+  "referencia": "ORI-AURORA-0161",
+  "proyecto": "AURORA",
+  "linea": "Sensores ambientales",
+  "clasificacion": "INTERNO",
+  "fecha": "2026-06-10",
+  "unidad": "Análisis de datos",
+  "estacion": "EST-05",
+  "estado": "PENDIENTE",
+  "media": 24.766,
+  "simulado": true,
+  "mediciones": [
+    {
+      "muestra": 1,
+      "valor": 25.623,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 2,
+      "valor": 27.354,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 3,
+      "valor": 22.094,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 4,
+      "valor": 22.606,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 5,
+      "valor": 24.525,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 6,
+      "valor": 25.65,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 7,
+      "valor": 27.138,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 8,
+      "valor": 26.158,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 9,
+      "valor": 20.904,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 10,
+      "valor": 25.643,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 11,
+      "valor": 22.389,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 12,
+      "valor": 27.112,
+      "unidad": "u.a."
+    }
+  ]
+}

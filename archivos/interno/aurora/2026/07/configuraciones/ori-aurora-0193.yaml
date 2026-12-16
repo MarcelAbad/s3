@@ -1,0 +1,10 @@
+referencia: "ORI-AURORA-0193"
+proyecto: "AURORA"
+linea: "Sensores ambientales"
+clasificacion: "INTERNO"
+fecha: "2026-07-12"
+unidad: "Calidad"
+estacion: "EST-01"
+estado: "VALIDADO"
+media: 24.345
+simulado: true

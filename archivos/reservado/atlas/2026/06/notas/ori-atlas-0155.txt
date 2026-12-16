@@ -1,0 +1,10 @@
+INSTITUTO ORION | Departamento de Investigación
+SIMULACIÓN DOCENTE — RESERVADO
+ORI-ATLAS-0155 | 2026-06-04
+Proyecto: ATLAS — Cartografía experimental
+Unidad: Instrumentación
+Estado: PENDIENTE
+
+Objeto: verificar la estabilidad de la estación EST-11.
+Resultado: media 22.152 u.a. sobre 12 muestras.
+Acción: revisar calibración y repetir el ensayo.

@@ -1,0 +1,10 @@
+INSTITUTO ORION | Departamento de Investigación
+SIMULACIÓN DOCENTE — INTERNO
+ORI-IRIS-0071 | 2026-03-12
+Proyecto: IRIS — Procesamiento de imágenes
+Unidad: Calidad
+Estado: PENDIENTE
+
+Objeto: verificar la estabilidad de la estación EST-11.
+Resultado: media 24.213 u.a. sobre 12 muestras.
+Acción: revisar calibración y repetir el ensayo.

@@ -1,0 +1,74 @@
+{
+  "referencia": "ORI-VEGA-0037",
+  "proyecto": "VEGA",
+  "linea": "Materiales y ensayos",
+  "clasificacion": "INTERNO",
+  "fecha": "2026-02-06",
+  "unidad": "Análisis de datos",
+  "estacion": "EST-01",
+  "estado": "VALIDADO",
+  "media": 24.047,
+  "simulado": true,
+  "mediciones": [
+    {
+      "muestra": 1,
+      "valor": 24.125,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 2,
+      "valor": 27.289,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 3,
+      "valor": 24.247,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 4,
+      "valor": 21.75,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 5,
+      "valor": 24.898,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 6,
+      "valor": 27.77,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 7,
+      "valor": 20.4,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 8,
+      "valor": 26.722,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 9,
+      "valor": 20.746,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 10,
+      "valor": 20.572,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 11,
+      "valor": 25.694,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 12,
+      "valor": 24.354,
+      "unidad": "u.a."
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "referencia": "ORI-HELIOS-0008",
+  "proyecto": "HELIOS",
+  "linea": "Energía y radiación solar",
+  "clasificacion": "INTERNO",
+  "fecha": "2026-01-08",
+  "unidad": "Instrumentación",
+  "estacion": "EST-08",
+  "estado": "PENDIENTE",
+  "media": 23.79,
+  "simulado": true,
+  "mediciones": [
+    {
+      "muestra": 1,
+      "valor": 23.687,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 2,
+      "valor": 24.106,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 3,
+      "valor": 20.788,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 4,
+      "valor": 20.741,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 5,
+      "valor": 27.428,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 6,
+      "valor": 23.137,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 7,
+      "valor": 26.837,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 8,
+      "valor": 21.428,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 9,
+      "valor": 23.349,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 10,
+      "valor": 22.175,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 11,
+      "valor": 26.618,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 12,
+      "valor": 25.187,
+      "unidad": "u.a."
+    }
+  ]
+}

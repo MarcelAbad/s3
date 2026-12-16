@@ -1,0 +1,74 @@
+{
+  "referencia": "ORI-VEGA-0205",
+  "proyecto": "VEGA",
+  "linea": "Materiales y ensayos",
+  "clasificacion": "RESTRINGIDO",
+  "fecha": "2026-07-24",
+  "unidad": "Calidad",
+  "estacion": "EST-01",
+  "estado": "VALIDADO",
+  "media": 24.505,
+  "simulado": true,
+  "mediciones": [
+    {
+      "muestra": 1,
+      "valor": 23.368,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 2,
+      "valor": 24.532,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 3,
+      "valor": 21.536,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 4,
+      "valor": 21.659,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 5,
+      "valor": 27.183,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 6,
+      "valor": 27.828,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 7,
+      "valor": 27.598,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 8,
+      "valor": 26.04,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 9,
+      "valor": 23.194,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 10,
+      "valor": 21.765,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 11,
+      "valor": 21.718,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 12,
+      "valor": 27.641,
+      "unidad": "u.a."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+INSTITUTO ORION | Departamento de Investigación
+SIMULACIÓN DOCENTE — RESERVADO
+ORI-HELIOS-0032 | 2026-02-01
+Proyecto: HELIOS — Energía y radiación solar
+Unidad: Instrumentación
+Estado: PENDIENTE
+
+Objeto: verificar la estabilidad de la estación EST-08.
+Resultado: media 23.35 u.a. sobre 12 muestras.
+Acción: revisar calibración y repetir el ensayo.

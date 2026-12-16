@@ -1,0 +1,74 @@
+{
+  "referencia": "ORI-LUMEN-0196",
+  "proyecto": "LUMEN",
+  "linea": "Óptica aplicada",
+  "clasificacion": "INTERNO",
+  "fecha": "2026-07-15",
+  "unidad": "Calidad",
+  "estacion": "EST-04",
+  "estado": "VALIDADO",
+  "media": 24.025,
+  "simulado": true,
+  "mediciones": [
+    {
+      "muestra": 1,
+      "valor": 27.275,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 2,
+      "valor": 24.706,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 3,
+      "valor": 23.079,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 4,
+      "valor": 22.175,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 5,
+      "valor": 21.196,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 6,
+      "valor": 27.587,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 7,
+      "valor": 24.568,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 8,
+      "valor": 26.732,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 9,
+      "valor": 20.296,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 10,
+      "valor": 22.803,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 11,
+      "valor": 27.082,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 12,
+      "valor": 20.796,
+      "unidad": "u.a."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+INSTITUTO ORION | Departamento de Investigación
+SIMULACIÓN DOCENTE — RESTRINGIDO
+ORI-LUMEN-0044 | 2026-02-13
+Proyecto: LUMEN — Óptica aplicada
+Unidad: Análisis de datos
+Estado: PENDIENTE
+
+Objeto: verificar la estabilidad de la estación EST-08.
+Resultado: media 24.514 u.a. sobre 12 muestras.
+Acción: revisar calibración y repetir el ensayo.

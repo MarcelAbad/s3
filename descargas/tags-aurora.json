@@ -1,0 +1,8 @@
+{
+  "TagSet": [
+    { "Key": "proyecto", "Value": "AURORA" },
+    { "Key": "estado", "Value": "revisado" },
+    { "Key": "conservacion", "Value": "permanente" },
+    { "Key": "departamento", "Value": "investigacion" }
+  ]
+}

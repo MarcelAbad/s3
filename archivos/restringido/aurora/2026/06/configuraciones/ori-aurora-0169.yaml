@@ -1,0 +1,10 @@
+referencia: "ORI-AURORA-0169"
+proyecto: "AURORA"
+linea: "Sensores ambientales"
+clasificacion: "RESTRINGIDO"
+fecha: "2026-06-18"
+unidad: "Análisis de datos"
+estacion: "EST-01"
+estado: "VALIDADO"
+media: 24.656
+simulado: true

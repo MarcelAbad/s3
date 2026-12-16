@@ -1,0 +1,10 @@
+INSTITUTO ORION | Departamento de Investigación
+SIMULACIÓN DOCENTE — RESTRINGIDO
+ORI-VEGA-0013 | 2026-01-13
+Proyecto: VEGA — Materiales y ensayos
+Unidad: Instrumentación
+Estado: VALIDADO
+
+Objeto: verificar la estabilidad de la estación EST-01.
+Resultado: media 24.393 u.a. sobre 12 muestras.
+Acción: archivar informe y conservar trazabilidad.

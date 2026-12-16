@@ -1,0 +1,74 @@
+{
+  "referencia": "ORI-ATLAS-0211",
+  "proyecto": "ATLAS",
+  "linea": "Cartografía experimental",
+  "clasificacion": "CONFIDENCIAL",
+  "fecha": "2026-07-30",
+  "unidad": "Calidad",
+  "estacion": "EST-07",
+  "estado": "VALIDADO",
+  "media": 23.47,
+  "simulado": true,
+  "mediciones": [
+    {
+      "muestra": 1,
+      "valor": 21.543,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 2,
+      "valor": 22.037,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 3,
+      "valor": 23.85,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 4,
+      "valor": 22.381,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 5,
+      "valor": 22.983,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 6,
+      "valor": 22.556,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 7,
+      "valor": 24.026,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 8,
+      "valor": 26.928,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 9,
+      "valor": 27.397,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 10,
+      "valor": 21.576,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 11,
+      "valor": 25.509,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 12,
+      "valor": 20.853,
+      "unidad": "u.a."
+    }
+  ]
+}

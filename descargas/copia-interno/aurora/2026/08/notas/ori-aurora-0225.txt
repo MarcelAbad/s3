@@ -1,0 +1,10 @@
+INSTITUTO ORION | Departamento de Investigación
+SIMULACIÓN DOCENTE — INTERNO
+ORI-AURORA-0225 | 2026-08-13
+Proyecto: AURORA — Sensores ambientales
+Unidad: Operaciones
+Estado: EN REVISION
+
+Objeto: verificar la estabilidad de la estación EST-09.
+Resultado: media 24.865 u.a. sobre 12 muestras.
+Acción: revisar calibración y repetir el ensayo.

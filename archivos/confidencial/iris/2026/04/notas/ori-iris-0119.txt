@@ -1,0 +1,10 @@
+INSTITUTO ORION | Departamento de Investigación
+SIMULACIÓN DOCENTE — CONFIDENCIAL
+ORI-IRIS-0119 | 2026-04-29
+Proyecto: IRIS — Procesamiento de imágenes
+Unidad: Operaciones
+Estado: PENDIENTE
+
+Objeto: verificar la estabilidad de la estación EST-11.
+Resultado: media 23.136 u.a. sobre 12 muestras.
+Acción: revisar calibración y repetir el ensayo.

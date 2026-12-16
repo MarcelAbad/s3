@@ -1,0 +1,74 @@
+{
+  "referencia": "ORI-LUMEN-0188",
+  "proyecto": "LUMEN",
+  "linea": "Óptica aplicada",
+  "clasificacion": "RESERVADO",
+  "fecha": "2026-07-07",
+  "unidad": "Análisis de datos",
+  "estacion": "EST-08",
+  "estado": "PENDIENTE",
+  "media": 24.5,
+  "simulado": true,
+  "mediciones": [
+    {
+      "muestra": 1,
+      "valor": 26.401,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 2,
+      "valor": 25.401,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 3,
+      "valor": 22.349,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 4,
+      "valor": 27.534,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 5,
+      "valor": 22.852,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 6,
+      "valor": 24.289,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 7,
+      "valor": 24.033,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 8,
+      "valor": 25.69,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 9,
+      "valor": 24.644,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 10,
+      "valor": 22.859,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 11,
+      "valor": 24.459,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 12,
+      "valor": 23.486,
+      "unidad": "u.a."
+    }
+  ]
+}

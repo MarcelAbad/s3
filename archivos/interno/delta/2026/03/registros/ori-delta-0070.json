@@ -1,0 +1,74 @@
+{
+  "referencia": "ORI-DELTA-0070",
+  "proyecto": "DELTA",
+  "linea": "Análisis de señales",
+  "clasificacion": "INTERNO",
+  "fecha": "2026-03-11",
+  "unidad": "Calidad",
+  "estacion": "EST-10",
+  "estado": "VALIDADO",
+  "media": 23.61,
+  "simulado": true,
+  "mediciones": [
+    {
+      "muestra": 1,
+      "valor": 23.891,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 2,
+      "valor": 20.361,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 3,
+      "valor": 26.888,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 4,
+      "valor": 22.693,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 5,
+      "valor": 20.615,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 6,
+      "valor": 23.807,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 7,
+      "valor": 23.888,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 8,
+      "valor": 25.707,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 9,
+      "valor": 20.879,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 10,
+      "valor": 26.919,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 11,
+      "valor": 26.212,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 12,
+      "valor": 21.457,
+      "unidad": "u.a."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+INSTITUTO ORION | Departamento de Investigación
+SIMULACIÓN DOCENTE — RESTRINGIDO
+ORI-IRIS-0015 | 2026-01-15
+Proyecto: IRIS — Procesamiento de imágenes
+Unidad: Instrumentación
+Estado: EN REVISION
+
+Objeto: verificar la estabilidad de la estación EST-03.
+Resultado: media 23.618 u.a. sobre 12 muestras.
+Acción: revisar calibración y repetir el ensayo.

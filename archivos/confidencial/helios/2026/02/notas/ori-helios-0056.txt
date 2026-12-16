@@ -1,0 +1,10 @@
+INSTITUTO ORION | Departamento de Investigación
+SIMULACIÓN DOCENTE — CONFIDENCIAL
+ORI-HELIOS-0056 | 2026-02-25
+Proyecto: HELIOS — Energía y radiación solar
+Unidad: Análisis de datos
+Estado: PENDIENTE
+
+Objeto: verificar la estabilidad de la estación EST-08.
+Resultado: media 24.479 u.a. sobre 12 muestras.
+Acción: revisar calibración y repetir el ensayo.

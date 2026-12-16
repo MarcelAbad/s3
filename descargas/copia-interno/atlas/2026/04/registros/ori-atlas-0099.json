@@ -1,0 +1,74 @@
+{
+  "referencia": "ORI-ATLAS-0099",
+  "proyecto": "ATLAS",
+  "linea": "Cartografía experimental",
+  "clasificacion": "INTERNO",
+  "fecha": "2026-04-09",
+  "unidad": "Operaciones",
+  "estacion": "EST-03",
+  "estado": "EN REVISION",
+  "media": 23.544,
+  "simulado": true,
+  "mediciones": [
+    {
+      "muestra": 1,
+      "valor": 21.732,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 2,
+      "valor": 26.38,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 3,
+      "valor": 23.283,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 4,
+      "valor": 20.175,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 5,
+      "valor": 21.562,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 6,
+      "valor": 24.663,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 7,
+      "valor": 22.749,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 8,
+      "valor": 26.607,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 9,
+      "valor": 20.963,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 10,
+      "valor": 23.587,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 11,
+      "valor": 27.072,
+      "unidad": "u.a."
+    },
+    {
+      "muestra": 12,
+      "valor": 23.76,
+      "unidad": "u.a."
+    }
+  ]
+}

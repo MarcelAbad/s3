@@ -1,0 +1,10 @@
+INSTITUTO ORION | Departamento de Investigación
+SIMULACIÓN DOCENTE — RESTRINGIDO
+ORI-LUMEN-0172 | 2026-06-21
+Proyecto: LUMEN — Óptica aplicada
+Unidad: Análisis de datos
+Estado: VALIDADO
+
+Objeto: verificar la estabilidad de la estación EST-04.
+Resultado: media 23.479 u.a. sobre 12 muestras.
+Acción: archivar informe y conservar trazabilidad.

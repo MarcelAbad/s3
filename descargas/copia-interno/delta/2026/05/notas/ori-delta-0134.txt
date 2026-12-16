@@ -1,0 +1,10 @@
+INSTITUTO ORION | Departamento de Investigación
+SIMULACIÓN DOCENTE — INTERNO
+ORI-DELTA-0134 | 2026-05-14
+Proyecto: DELTA — Análisis de señales
+Unidad: Instrumentación
+Estado: PENDIENTE
+
+Objeto: verificar la estabilidad de la estación EST-02.
+Resultado: media 23.518 u.a. sobre 12 muestras.
+Acción: revisar calibración y repetir el ensayo.

@@ -1,0 +1,10 @@
+INSTITUTO ORION | Departamento de Investigación
+SIMULACIÓN DOCENTE — INTERNO
+ORI-NEXO-0098 | 2026-04-08
+Proyecto: NEXO — Redes de instrumentación
+Unidad: Operaciones
+Estado: PENDIENTE
+
+Objeto: verificar la estabilidad de la estación EST-02.
+Resultado: media 25.955 u.a. sobre 12 muestras.
+Acción: revisar calibración y repetir el ensayo.
